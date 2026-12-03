@@ -1,6 +1,6 @@
 === Durabix - EU Legal Guarantee Notice for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, legal guarantee, garan label, harmonised notice, green claims
+Tags: legal guarantee, garan, consumer rights, harmonised notice, green claims
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
