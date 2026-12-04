@@ -88,6 +88,12 @@ The repairability class from the energy label of a smartphone or slate tablet. C
 6. The full GARAN label with the years, brand and model identifier filled in.
 7. The notice line above the place order button on the block checkout.
 
+== Privacy ==
+
+Durabix stores its settings and per-product guarantee fields in your WordPress database and attaches the guarantee notice and generated label files to the customer's order confirmation emails sent by WooCommerce; it stores no personal data, sets no cookies and sends no data to external services.
+
+Full details: [plogins.com/durabix/privacy/](https://plogins.com/durabix/privacy/)
+
 == Changelog ==
 
 = 1.5.2 =
