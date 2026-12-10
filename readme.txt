@@ -4,7 +4,7 @@ Tags: legal guarantee, garan, consumer rights, harmonised notice, green claims
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.5.2
+Stable tag: 1.5.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -95,6 +95,9 @@ Durabix stores its settings and per-product guarantee fields in your WordPress d
 Full details: [plogins.com/durabix/privacy/](https://plogins.com/durabix/privacy/)
 
 == Changelog ==
+
+= 1.5.3 =
+* Privacy notice: readme privacy section and a pointer in the WordPress privacy policy guide.
 
 = 1.5.2 =
 * Packaging: local session notes and agent config are excluded from the plugin zip.
